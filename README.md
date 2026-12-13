@@ -38,7 +38,7 @@ A brief summary of the project is as follows:
 classDiagram
     class Game {
         -Player player
-        -List Scene
+        -List scene
         -string currentScene
         +start() void
         +loadNextScene() void
@@ -57,7 +57,7 @@ classDiagram
         -string sceneName
         -string text
         -string route
-        -List Choice
+        -List choice
         +show() void
     }
 
@@ -71,8 +71,9 @@ classDiagram
         +selectChoice(Player player) string
     }
 
-    Game "1" *-- "1" Player : manages
-    Game "1" o-- "1..*" Scene : holds
-    Scene "1" *-- "1..*" Choice : offers
-    Choice ..> Player : updates
+    Game "1" *-- "1" Player
+    Game "1" o-- "1..*" Scene
+    Scene "1" *-- "1..*" Choice
+    Choice ..> Player
+
 ```
