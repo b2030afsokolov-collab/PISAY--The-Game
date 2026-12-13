@@ -33,6 +33,7 @@ A brief summary of the project is as follows:
 #### ***How they interact:***
 `Game` starts by creating the `Player` and loading the `Scene` that matches `currentScene`, then `Scene` runs `show()` to display the story text and its list of `Choice` options. When you pick an option, `Choice` runs `selectChoice(player)` to print the reply, update `Player`'s grades or route if needed, and return `nextScene`, which `Game` passes into `loadNextScene()` to load the next moment until the year ends and `ending()` plays.
 
+### Mermaid Diagram:
 
 ```mermaid
 classDiagram
@@ -77,3 +78,14 @@ classDiagram
     Choice ..> Player
 
 ```
+
+### Goals:
+
+PISAY: The Game aims to give newcomers, current Pisay students, and alumni alike a light, relatable, and fun storyline VN, while keeping the code neat with four (4) major classes, and easy to add updates later on.
+
+
+**Objective 1**: Create story scenes with clear narration, numbered choices, and replies for each pick.
+
+**Objective 2**: Track the player's name, grades from occasional skill-checks, and chosen classmate routes.
+
+**Objective 3**: Connect the whole school year from start to finish with route-based endings, and allow the player to replay via a replay option.
