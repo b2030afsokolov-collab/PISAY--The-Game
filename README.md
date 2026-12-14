@@ -3,7 +3,7 @@
 ### Project Title or Name of the Application    :    PISAY: The Game
 ### Section    :    9 - Rubidium
 ### Group Members  :  CORPUZ, PIALAGO, SOKOLOV
-### Date (Proposal Date)  :  Dec 13, 2026
+### Date (Proposal Date)  :  Dec 14, 2026
 
 #
 
@@ -89,3 +89,7 @@ PISAY: The Game aims to give newcomers, current Pisay students, and alumni alike
 **Objective 2**: Track the player's name, grades from occasional skill-checks, and chosen classmate routes.
 
 **Objective 3**: Connect the whole school year from start to finish with route-based endings, and allow the player to replay via a replay option.
+
+### Message to Sir Roy :>
+
+We personally like story-telling games and writing stories alike. Through this project, we not only incorprate coding itself, but are able to connect it with our personal interests. Choosing the theme of Pisay also relates it to our student lives, and making a game **about** Pisay is best made by Pisay students themselves. Creating this project allows us to use the experiences we have in this school to a relatable and interactive game... Also we really worked hard on this so please sir 🥺
